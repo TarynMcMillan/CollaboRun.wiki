@@ -9,7 +9,7 @@ The pages here will cover topics related to the setup of our unique project. If 
 
 We encourage you to create your own assets for this project. However, pre-made assets are often useful for prototyping and testing. You can find free game assets on the following websites:
 * [Unity Asset Store](https://assetstore.unity.com): This is the official asset store for Unity. You can filter search results by price to find free assets.
-*[OpenGameArt](https://opengameart.org/): This is a large database of free game assets. Please make sure that any assets you use for this project are in the public domain (look for a CC0 license).
-*[Freesound](https://freesound.org/): This is an excellent database for music clips and sound effects. You can filter search results by license type so be sure you are searching assets in the public domain.
+* [OpenGameArt](https://opengameart.org/): This is a large database of free game assets. Please make sure that any assets you use for this project are in the public domain (look for a CC0 license).
+* [Freesound](https://freesound.org/): This is an excellent database for music clips and sound effects. You can filter search results by license type so be sure you are searching assets in the public domain.
 
 
