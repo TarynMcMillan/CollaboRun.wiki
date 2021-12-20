@@ -12,4 +12,3 @@ We encourage you to create your own assets for this project. However, pre-made a
 * [OpenGameArt](https://opengameart.org/): This is a large database of free game assets. Please make sure that any assets you use for this project are in the public domain (look for a CC0 license).
 * [Freesound](https://freesound.org/): This is an excellent database for music clips and sound effects. You can filter search results by license type so be sure you are searching assets in the public domain.
 
-
