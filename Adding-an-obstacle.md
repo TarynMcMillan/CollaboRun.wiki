@@ -1,4 +1,4 @@
-1. In the `Project Assets` window, open the **Prefabs** folder. Then click on **Obstacles**.
+1. In the **Project Assets** window, open the **Prefabs** folder. Then click on **Obstacles**.
 2. Select one of the existing obstacles in this folder, then press CTRL-D to duplicate it.
 3. Right-click your new platform asset, then select **Rename** to give your asset a new name.
 4. Double click the asset to open it in the prefab editor window. In the Hierarchy, you will now see a parent object with the asset name plus several child objects containing the sprites for that asset.
