@@ -7,4 +7,4 @@
 5. Select a child object and lock the **Inspector**. Drag and drop your desired sprite into the **Inspector** in the `Sprite Renderer` component. Do this for each of the child objects. Feel free to delete and/or add children to achieve a certain look for your asset.
 6. To return to the **Hierarchy**, click the small left-facing arrow next to the prefab name in the **Inspector**. Select the `Obstacle Spawner` asset in the **Hierarchy**. 
 7. Drag and drop your obstacle prefab into the **Inspector** under **Obstacles** in the `Obstacle Spawner` component. This will add another element to the public `obstacles` list in the `ObstacleSpawner` class.
-8. Your obstacle should now appear randomly when the game **is in Play mode**! Should you need to remove your obstacle, simply re-select it in the `Obstacle Spawner` component and click the minus button twice. 
+8. Your obstacle should now appear randomly when the game is in **Play mode**! Should you need to remove your obstacle, simply re-select it in the `Obstacle Spawner` component and click the minus button twice. 
