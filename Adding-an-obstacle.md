@@ -1,3 +1,5 @@
+**This information is current as of January 10, 2022.**
+
 1. In the **Project Assets** window, open the **Prefabs** folder. Then click on **Obstacles**.
 2. Select one of the existing obstacles in this folder, then press **CTRL-D** to duplicate it.
 3. Right-click your new obstacle asset, then select **Rename** to give your asset a new name.
